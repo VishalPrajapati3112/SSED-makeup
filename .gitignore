@@ -4,3 +4,7 @@ node_modules
 coverage
 dist
 .github
+.env
+k8s/secret.yaml
+node_modules/
+dist/
