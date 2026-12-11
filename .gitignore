@@ -5,3 +5,7 @@ coverage
 dist
 .github
 k8s/secret.yaml
+.env
+k8s/secret.yaml
+node_modules/
+dist/
